@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-15 06:19:05",
+  "last_checked": "2026-11-22 03:05:44",
   "deals": [
     {
       "title": "Corporate SUNday",
@@ -10,18 +10,18 @@
       "link": "https://www.mycorporate.co.il/?aid=6",
       "type": "D",
       "button_text": "לפרטים",
-      "updated_at": "2026-11-15 06:19:05"
+      "updated_at": "2026-11-22 03:05:44"
     },
     {
-      "title": "שובר למחסני חשמל",
-      "details_raw": "לרכישה ב-₪200\nבשווי ₪250",
-      "price": "לרכישה ב-₪200",
-      "value": "בשווי ₪250",
-      "image": "https://styleproductionpublic.blob.core.windows.net/files/560/FILE-20231219-1148N574JSCCZTU9_350.jpg",
-      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=E93BB834-9F66-45EC-A777-DFC9B447",
+      "title": "שובר ל-CASTRO",
+      "details_raw": "לרכישה ב-₪50\nבשווי ₪100",
+      "price": "לרכישה ב-₪50",
+      "value": "בשווי ₪100",
+      "image": "https://styleproductionpublic.blob.core.windows.net/images/FILE-20261013-1131EMVEMQ7GFDQ2_350.jpg",
+      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=73F16916-182F-4F67-8E55-0CCB6960",
       "type": "C",
       "button_text": "לרכישה",
-      "updated_at": "2026-11-15 06:19:05"
+      "updated_at": "2026-11-22 03:05:44"
     }
   ],
   "title": "Corporate SUNDAY"
