@@ -1,16 +1,16 @@
 {
-  "last_checked": "2026-11-29 07:01:18",
+  "last_checked": "2026-12-06 04:11:43",
   "deals": [
     {
-      "title": "מארז סופגניות משולב - 2 'רגילות' , 2 'מיוחדות'",
-      "details_raw": "לרכישה ב-₪19\nבשווי ₪45",
-      "price": "לרכישה ב-₪19",
-      "value": "בשווי ₪45",
-      "image": "https://styleproductionpublic.blob.core.windows.net/images/FILE-20261019-0944K95WY1RDDFTY_350.jpg",
-      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=763015E0-C465-48E1-B550-804BF02A",
+      "title": "מארז סופגניות קלאסי",
+      "details_raw": "לרכישה ב- ₪9\nבמקום ₪30",
+      "price": "לרכישה ב- ₪9",
+      "value": "",
+      "image": "https://styleproductionpublic.blob.core.windows.net/images/FILE-20251109-1251ENNRN3DJFFJQ_350.jpg",
+      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=F5182C82-A93A-4612-9583-6A857D9D",
       "type": "C",
       "button_text": "לרכישה",
-      "updated_at": "2026-11-29 07:01:18"
+      "updated_at": "2026-12-06 04:11:43"
     },
     {
       "title": "Corporate SUNday",
@@ -21,7 +21,7 @@
       "link": "https://www.mycorporate.co.il/?aid=6",
       "type": "D",
       "button_text": "לפרטים",
-      "updated_at": "2026-11-29 07:01:18"
+      "updated_at": "2026-12-06 04:11:43"
     }
   ],
   "title": "Corporate SUNDAY"
