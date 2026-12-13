@@ -1,16 +1,16 @@
 {
-  "last_checked": "2026-12-06 07:19:38",
+  "last_checked": "2026-12-13 11:00:58",
   "deals": [
     {
-      "title": "מארז סופגניות קלאסי",
-      "details_raw": "לרכישה ב- ₪9\nבמקום ₪30",
-      "price": "לרכישה ב- ₪9",
+      "title": "פיצה משפחתית",
+      "details_raw": "לרכישה ב-₪35\nבמקום ₪75",
+      "price": "לרכישה ב-₪35",
       "value": "",
-      "image": "https://styleproductionpublic.blob.core.windows.net/images/FILE-20251109-1251ENNRN3DJFFJQ_350.jpg",
-      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=F5182C82-A93A-4612-9583-6A857D9D",
+      "image": "https://styleproductionpublic.blob.core.windows.net/files/560/FILE-20250216-141961RH2MGCGJB6_350.jpg",
+      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=7F1C9871-89C9-4360-B2F9-300AB5B2",
       "type": "C",
       "button_text": "לרכישה",
-      "updated_at": "2026-12-06 07:19:38"
+      "updated_at": "2026-12-13 11:00:58"
     },
     {
       "title": "Corporate SUNday",
@@ -21,7 +21,7 @@
       "link": "https://www.mycorporate.co.il/?aid=6",
       "type": "D",
       "button_text": "לפרטים",
-      "updated_at": "2026-12-06 07:19:38"
+      "updated_at": "2026-12-13 11:00:58"
     }
   ],
   "title": "Corporate SUNDAY"
