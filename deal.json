@@ -1,16 +1,16 @@
 {
-  "last_checked": "2026-12-13 13:12:02",
+  "last_checked": "2026-12-20 01:47:56",
   "deals": [
     {
-      "title": "פיצה משפחתית",
-      "details_raw": "לרכישה ב-₪35\nבמקום ₪75",
-      "price": "לרכישה ב-₪35",
-      "value": "",
-      "image": "https://styleproductionpublic.blob.core.windows.net/files/560/FILE-20250216-141961RH2MGCGJB6_350.jpg",
-      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=7F1C9871-89C9-4360-B2F9-300AB5B2",
+      "title": "תו קנייה ל-HOODIES",
+      "details_raw": "לרכישה ב-₪25\nבשווי ₪50",
+      "price": "לרכישה ב-₪25",
+      "value": "בשווי ₪50",
+      "image": "https://styleproductionpublic.blob.core.windows.net/images/FILE-20261013-1136EXCHZJ3FRK4H_350.jpg",
+      "link": "https://www.mycorporate.co.il/?page=Benefit&uuid=A40F6175-8A96-4B18-A939-6E9825C8",
       "type": "C",
       "button_text": "לרכישה",
-      "updated_at": "2026-12-13 13:12:02"
+      "updated_at": "2026-12-20 01:47:56"
     },
     {
       "title": "Corporate SUNday",
@@ -21,7 +21,7 @@
       "link": "https://www.mycorporate.co.il/?aid=6",
       "type": "D",
       "button_text": "לפרטים",
-      "updated_at": "2026-12-13 13:12:02"
+      "updated_at": "2026-12-20 01:47:56"
     }
   ],
   "title": "Corporate SUNDAY"
